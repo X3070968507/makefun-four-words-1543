@@ -3,8 +3,7 @@ import os
 # One line of direct speech, under the 140-character cap: the moment
 # someone realises the room heard the thing meant for one person.
 ENTRY = (
-    '"Wait, is this mic live? Then forget everything I just said '
-    'about the budget."'
+    '"Wait, is this mic live? Oh no — forget everything I just said about the budget."'
 )
 
 
