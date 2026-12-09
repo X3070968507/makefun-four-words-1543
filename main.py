@@ -1,7 +1,8 @@
 import os
 
 # One line of direct speech, under the 140-character cap: the moment
-# someone realises the room heard the thing meant for one person.
+# someone realises the whole room heard what was meant for one person,
+# and the regret lands before the sentence even finishes.
 ENTRY = (
     '"Wait, is this mic live? Oh no — forget the budget bit, forget all of it."'
 )
